@@ -1,2 +1,4 @@
-Welcome to the CustomizeView wiki!测试一下测试一下
-Welcome to the CustomizeView wiki!测试一下测试一下
+＃自定义VIEW的分类
+扩展
+组合
+重写
